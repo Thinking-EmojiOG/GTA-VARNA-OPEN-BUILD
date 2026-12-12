@@ -1,0 +1,1 @@
+Extract this website ZIP. Open index.html to preview locally. To publish without GitHub, sign in at https://app.netlify.com/drop and upload the extracted varna_site folder. Review the source and obtain permission for public redistribution first. The site has a working relative link to the included project ZIP. No backend or contribution upload service is configured.
